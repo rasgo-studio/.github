@@ -19,6 +19,11 @@
 <!-- Las casillas de los criterios de aceptación de la tarea, con sus pasos de Cómo probarlo. Las marca Sergio al probar. -->
 - [ ]
 
+### Checks en local
+<!-- Mientras GitHub Actions no corra en los repositorios privados, el agente corre en local los checks de «Check before pushing» del AGENTS.md del repositorio y los pega aquí: cada comando con su resultado (cuántas pruebas pasan, si hay errores) y el commit en el que los corrió (7-oficio/validar.md de RASGO OS). «No aplica» si el CI de GitHub corre en este repositorio. -->
+- Commit:
+-
+
 ### Riesgos
 <!-- Migraciones, permisos, dependencias nuevas (con el porqué y la alternativa nativa descartada), configuración tocada. «Ninguno» si no hay. -->
 -
